@@ -1,0 +1,115 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(90deg, #121216 0.000%, #121216 7.692%, #16171a calc(7.692% + 1px), #16171a 15.385%, #1a1b1f calc(15.385% + 1px), #1a1b1f 23.077%, #1f2023 calc(23.077% + 1px), #1f2023 30.769%, #232427 calc(30.769% + 1px), #232427 38.462%, #27282b calc(38.462% + 1px), #27282b 46.154%, #2b2c2f calc(46.154% + 1px), #2b2c2f 53.846%, #2f3033 calc(53.846% + 1px), #2f3033 61.538%, #323337 calc(61.538% + 1px), #323337 69.231%, #36373a calc(69.231% + 1px), #36373a 76.923%, #38393d calc(76.923% + 1px), #38393d 84.615%, #3b3c40 calc(84.615% + 1px), #3b3c40 92.308%, #3d3e42 calc(92.308% + 1px) 100.000%);    padding:20px;
+}
+
+#recetas{
+    display:flex;
+    gap:25px;
+    align-items:flex-start;
+}
+
+.form-group{
+    width:220px;;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:10px;
+    font-size:18px;
+    font-weight:bold;
+    color: white;
+}
+
+.form-control{
+    width:100%;
+    height:650px;
+    border:2px solid #8d7a63;
+    border-radius:5px;
+    background: white;
+    font-size:15px;
+    padding:5px;
+}
+
+.recetas-container{
+    display:flex;
+    gap:20px;
+    justify-content:flex-start;
+}
+
+.card{
+    width:320px;
+    background: white;
+    border-radius:15px;
+    overflow:hidden;
+    border:2px solid #c9c0b5;
+    box-shadow:0 4px 8px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    display:block;
+}
+
+.card-body{
+    padding:15px;
+}
+
+.card-body h3{
+    margin-bottom:12px;
+    color: black;
+    font-size:24px;
+    font-family: Georgia, serif;
+}
+
+.card-body h4{
+    margin-top:12px;
+    margin-bottom:6px;
+    color:#444;
+    font-size:16px;
+}
+
+.card-body ul{
+    padding-left:20px;
+    margin-bottom:12px;
+}
+
+.card-body ul li{
+    margin-bottom:4px;
+    font-size:14px;
+    line-height:1.4;
+}
+
+.card-body ol{
+    padding-left:20px;
+    margin-bottom:12px;
+}
+
+.card-body ol li{
+    margin-bottom:6px;
+    font-size:14px;
+    line-height:1.4;
+}
+
+.info-receta{
+    margin-top:10px;
+    padding-top:10px;
+    border-top:1px solid #ccc;
+}
+
+.info-receta p{
+    margin-bottom:5px;
+    font-size:13px;
+}
+
+.info-receta strong{
+    color:black;
+}
